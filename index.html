@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Double Divots — Golf For The Rest Of Us</title>
+  <meta name="description" content="Double Divots is golf apparel for players who love the game more than their scorecard. Swing hard. Look good. Repeat." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%230b3d2e'/><text x='50' y='66' font-size='48' text-anchor='middle' fill='%23e8fb5a' font-family='Arial Black'>DD</text></svg>" />
+</head>
+<body>
+
+  <!-- Announcement bar -->
+  <div class="announce">
+    <div class="announce__track">
+      <span>FREE SHIPPING OVER $75</span><span class="dot">●</span>
+      <span>NEW: THE MULLIGAN COLLECTION</span><span class="dot">●</span>
+      <span>SWING HARD. LOOK GOOD. REPEAT.</span><span class="dot">●</span>
+      <span>FREE SHIPPING OVER $75</span><span class="dot">●</span>
+      <span>NEW: THE MULLIGAN COLLECTION</span><span class="dot">●</span>
+      <span>SWING HARD. LOOK GOOD. REPEAT.</span><span class="dot">●</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo" aria-label="Double Divots home">
+        <span class="nav__logo-mark">DD</span>
+        <span class="nav__logo-text">DOUBLE&nbsp;DIVOTS</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="shop.html">Shop All</a></li>
+        <li><a href="shop.html#tops">Tops</a></li>
+        <li><a href="shop.html#headwear">Headwear</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#clubhouse">The Clubhouse</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button class="nav__burger" id="navBurger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="shop.html">Shop All</a>
+      <a href="shop.html#tops">Tops</a>
+      <a href="shop.html#headwear">Headwear</a>
+      <a href="#story">Our Story</a>
+      <a href="#clubhouse">The Clubhouse</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__blob hero__blob--1"></div>
+        <div class="hero__blob hero__blob--2"></div>
+        <svg class="hero__ball" viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="56" fill="#fffdf6" stroke="#10131a" stroke-width="3"/>
+          <g fill="#d8d4c5">
+            <circle cx="42" cy="40" r="5"/><circle cx="64" cy="34" r="5"/><circle cx="84" cy="44" r="5"/>
+            <circle cx="34" cy="62" r="5"/><circle cx="56" cy="58" r="5"/><circle cx="78" cy="64" r="5"/>
+            <circle cx="44" cy="84" r="5"/><circle cx="66" cy="82" r="5"/>
+          </g>
+        </svg>
+        <svg class="hero__tee" viewBox="0 0 60 140" aria-hidden="true">
+          <path d="M6 8h48l-16 28v90a6 6 0 0 1-12 0V36L6 8Z" fill="#ff5c39" stroke="#10131a" stroke-width="3"/>
+        </svg>
+      </div>
+      <div class="container hero__inner">
+        <p class="hero__kicker reveal-up">EST. 2026 — FOR THE WEEKEND WARRIORS</p>
+        <h1 class="hero__title">
+          <span class="hero__line"><span>GOLF FOR</span></span>
+          <span class="hero__line"><span>THE <em>REST</em></span></span>
+          <span class="hero__line"><span>OF US<span class="hero__flag">⛳</span></span></span>
+        </h1>
+        <p class="hero__sub reveal-up">Style points count when the scorecard doesn't. Apparel for golfers who take two divots, zero lessons, and every round with the boys seriously.</p>
+        <div class="hero__cta reveal-up">
+          <a href="shop.html" class="btn btn--primary">Shop The Drop <span class="btn__arrow">→</span></a>
+          <a href="#story" class="btn btn--ghost">Our Story</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>SWING HARD</span><i>✦</i><span>LOOK GOOD</span><i>✦</i><span>LOSE BALLS</span><i>✦</i><span>REPEAT</span><i>✦</i>
+        <span>SWING HARD</span><i>✦</i><span>LOOK GOOD</span><i>✦</i><span>LOSE BALLS</span><i>✦</i><span>REPEAT</span><i>✦</i>
+        <span>SWING HARD</span><i>✦</i><span>LOOK GOOD</span><i>✦</i><span>LOSE BALLS</span><i>✦</i><span>REPEAT</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- Collections -->
+    <section class="collections section">
+      <div class="container">
+        <div class="section__head reveal-up">
+          <h2 class="section__title">Shop By <em>Vibe</em></h2>
+          <a href="shop.html" class="section__link">View All →</a>
+        </div>
+        <div class="collections__grid">
+          <a href="shop.html#tops" class="collection-card reveal-up" style="--card-bg:#0b3d2e;--card-ink:#fffdf6;">
+            <div class="collection-card__art" data-art="polo"></div>
+            <div class="collection-card__meta">
+              <h3>Tops</h3>
+              <p>Polos, tees &amp; hoodies built for the 19th hole</p>
+              <span class="collection-card__cta">Shop Tops →</span>
+            </div>
+          </a>
+          <a href="shop.html#headwear" class="collection-card reveal-up" style="--card-bg:#e8fb5a;--card-ink:#10131a;">
+            <div class="collection-card__art" data-art="cap"></div>
+            <div class="collection-card__meta">
+              <h3>Headwear</h3>
+              <p>Hide the bad haircut. Frame the good attitude.</p>
+              <span class="collection-card__cta">Shop Headwear →</span>
+            </div>
+          </a>
+          <a href="shop.html#accessories" class="collection-card reveal-up" style="--card-bg:#ff5c39;--card-ink:#fffdf6;">
+            <div class="collection-card__art" data-art="glove"></div>
+            <div class="collection-card__meta">
+              <h3>Accessories</h3>
+              <p>The small stuff that saves a bad round</p>
+              <span class="collection-card__cta">Shop Accessories →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best sellers -->
+    <section class="section section--cream">
+      <div class="container">
+        <div class="section__head reveal-up">
+          <h2 class="section__title">The <em>Heavy Hitters</em></h2>
+          <a href="shop.html" class="section__link">Shop All →</a>
+        </div>
+        <div class="product-grid" id="featuredGrid"><!-- rendered by JS --></div>
+      </div>
+    </section>
+
+    <!-- Story / split -->
+    <section class="story section" id="story">
+      <div class="container story__grid">
+        <div class="story__visual reveal-up">
+          <div class="story__card">
+            <div class="story__scorecard">
+              <div class="story__score-row story__score-row--head"><span>HOLE</span><span>PAR</span><span>YOU</span></div>
+              <div class="story__score-row"><span>1</span><span>4</span><span class="bad">7</span></div>
+              <div class="story__score-row"><span>2</span><span>3</span><span class="bad">6</span></div>
+              <div class="story__score-row"><span>3</span><span>5</span><span class="good">4 ?!</span></div>
+              <div class="story__score-row"><span>4</span><span>4</span><span class="bad">9</span></div>
+              <div class="story__score-stamp">STILL HAD FUN</div>
+            </div>
+          </div>
+        </div>
+        <div class="story__copy">
+          <p class="eyebrow reveal-up">OUR STORY</p>
+          <h2 class="section__title reveal-up">Born From A <em>Triple Bogey</em></h2>
+          <p class="reveal-up">Double Divots started the way every great golf story does: a shanked drive, a lost ball, and a long walk back to the cart laughing about it. We're not building gear for scratch golfers. We're building it for the rest of us — the weekend warriors, the mulligan takers, the guys who keep score in beers, not strokes.</p>
+          <p class="reveal-up">Every piece is designed to look sharp on the first tee and feel right at the clubhouse bar. Because your swing might be a work in progress, but your fit never should be.</p>
+          <div class="story__stats reveal-up">
+            <div class="stat"><strong data-count="27">0</strong><span>Handicap, proudly</span></div>
+            <div class="stat"><strong data-count="14">0</strong><span>Balls lost per round</span></div>
+            <div class="stat"><strong data-count="100">0</strong><span>% good vibes</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner CTA -->
+    <section class="banner">
+      <div class="banner__track" aria-hidden="true">
+        <span>THE MULLIGAN COLLECTION&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+        <span>THE MULLIGAN COLLECTION&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+        <span>THE MULLIGAN COLLECTION&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+      </div>
+      <div class="banner__inner container">
+        <h2 class="reveal-up">Everyone deserves a <em>second swing.</em></h2>
+        <a href="shop.html" class="btn btn--lime reveal-up">Shop The Collection <span class="btn__arrow">→</span></a>
+      </div>
+    </section>
+
+    <!-- Clubhouse / testimonials -->
+    <section class="section section--cream" id="clubhouse">
+      <div class="container">
+        <div class="section__head reveal-up">
+          <h2 class="section__title">From The <em>Clubhouse</em></h2>
+        </div>
+        <div class="reviews">
+          <figure class="review reveal-up">
+            <div class="review__stars">★★★★★</div>
+            <blockquote>"Shot a 103 but got three compliments on the polo. Net win."</blockquote>
+            <figcaption>— Marcus T., 27 handicap</figcaption>
+          </figure>
+          <figure class="review reveal-up">
+            <div class="review__stars">★★★★★</div>
+            <blockquote>"The rope hat has survived two pond retrievals and a cart flip. Buy it."</blockquote>
+            <figcaption>— Danny R., cart enthusiast</figcaption>
+          </figure>
+          <figure class="review reveal-up">
+            <div class="review__stars">★★★★★</div>
+            <blockquote>"My buddies all asked where I got the quarter zip. Told them a pro shop. Sorry boys."</blockquote>
+            <figcaption>— Jake W., breakfast ball believer</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter section">
+      <div class="container newsletter__inner">
+        <h2 class="reveal-up">Join The <em>Foursome</em></h2>
+        <p class="reveal-up">Early drops, member pricing, and zero swing tips. We promise.</p>
+        <form class="newsletter__form reveal-up" id="newsletterForm">
+          <input type="email" placeholder="your@email.com" required aria-label="Email address" />
+          <button type="submit" class="btn btn--lime">Sign Up</button>
+        </form>
+        <p class="newsletter__success" id="newsletterSuccess">You're in. See you on the tee box. 🤝</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="footer__logo">DOUBLE DIVOTS</span>
+          <p>Golf apparel for players who love the game more than the scorecard.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Shop</h4>
+          <a href="shop.html">All Products</a>
+          <a href="shop.html#tops">Tops</a>
+          <a href="shop.html#headwear">Headwear</a>
+          <a href="shop.html#accessories">Accessories</a>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="index.html#story">Our Story</a>
+          <a href="index.html#clubhouse">The Clubhouse</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer__col">
+          <h4>Support</h4>
+          <a href="#">Shipping &amp; Returns</a>
+          <a href="#">Size Guide</a>
+          <a href="#">FAQ</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Double Divots. All rights reserved.</span>
+        <span>Swing hard. Look good. Repeat.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-drawer__head">
+      <h3>Your Bag <span id="cartDrawerCount"></span></h3>
+      <button class="cart-drawer__close" id="cartClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-drawer__shipbar">
+      <p id="shipMsg">You're <strong>$75.00</strong> away from free shipping</p>
+      <div class="shipbar"><div class="shipbar__fill" id="shipFill"></div></div>
+    </div>
+    <div class="cart-drawer__items" id="cartItems"></div>
+    <div class="cart-drawer__foot">
+      <div class="cart-drawer__subtotal"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <button class="btn btn--primary btn--full" id="checkoutBtn">Checkout <span class="btn__arrow">→</span></button>
+      <p class="cart-drawer__note">Shipping &amp; taxes calculated at checkout</p>
+    </div>
+  </aside>
+
+  <!-- Quick view modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="quickViewModal" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
